@@ -1,0 +1,501 @@
+[
+  {
+    "id": "europa-plus",
+    "name": "EUROPA PLUS ARMENIA",
+    "genre": "Երաժշտական / Փոփ",
+    "stream_url": "https://de.auroramedia.am/europaplus",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/europaplus.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "kiss-fm",
+    "name": "KISS FM Armenia",
+    "genre": "Երաժշտական / Հիթեր / Լրատվական",
+    "stream_url": "https://de.auroramedia.am/kiss",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/kissfm.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "pop-fm",
+    "name": "Pop FM",
+    "genre": "Երաժշտական / Փոփ / Հիթեր",
+    "stream_url": "http://s6.voscast.com:11646/popfm",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/pop.png"
+  },
+  {
+    "id": "autoradio-yerevan",
+    "name": "AUTORADIO YEREVAN FM89.7",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://de.auroramedia.am/autoradio",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/autoradio.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-shanson-yerevan",
+    "name": "Radio Shanson Yerevan",
+    "genre": "Երաժշտական / Շանսոն",
+    "stream_url": "http://164.132.169.60:8070/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/shanson.png"
+  },
+  {
+    "id": "radio-jan",
+    "name": "Radio Jan",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://s7.voscast.com:10259/radiojan",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiojan.png"
+  },
+  {
+    "id": "vem-radio",
+    "name": "Vem Radio",
+    "genre": "Մշակութային / Հոգևոր / Դասական",
+    "stream_url": "https://eu1.stream4cast.com/proxy/vemradio/live",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/vem.png"
+  },
+  {
+    "id": "radio-zark",
+    "name": "Radio Zark",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://eu.stream4cast.com/proxy/radiozark/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/zark.png"
+  },
+  {
+    "id": "radio-mir",
+    "name": "Radio Mir Armenia",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiomir.png"
+  },
+  {
+    "id": "go-fm",
+    "name": "Go FM",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://gosport.webcaramba.com/gosport128.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/gosport.png"
+  },
+  {
+    "id": "radio-arevik",
+    "name": "Radio Arevik",
+    "genre": "Մանկական / Երաժշտական / Ժամանցային",
+    "stream_url": "https://eu1.stream4cast.com/proxy/aamiryan/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/arevik.png"
+  },
+  {
+    "id": "im-radio",
+    "name": "Im Radio",
+    "genre": "Երիտասարդական / Ժամանցային",
+    "stream_url": "http://217.182.133.119:8070/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/imradio.png"
+  },
+  {
+    "id": "radio-comedy",
+    "name": "RadioComedy",
+    "genre": "Հումորային / Երաժշտական / Ժամանցային",
+    "stream_url": "http://s6.voscast.com:11536/1fm",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/comedy.png"
+  },
+  {
+    "id": "radio-aurora",
+    "name": "Radio Aurora Armenia",
+    "genre": "Լրատվական / Երաժշտական / Ժամանցային",
+    "stream_url": "https://de.auroramedia.am/aurora2.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radioaurora.png"
+  },
+  {
+    "id": "yerevan-fm",
+    "name": "RADIO YEREVAN FM Armenia",
+    "genre": "Երաժշտական / Ջազ / Բլյուզ",
+    "stream_url": "https://de.auroramedia.am/yerevanfm",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/yerevanfm.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-france",
+    "name": "Radio France Internationale",
+    "genre": "Լրատվական",
+    "stream_url": "https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/rfi.png"
+  },
+  {
+    "id": "radio-van",
+    "name": "Radio Van FM103.1",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://de.auroramedia.am/radiovan",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiovan.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-marshal",
+    "name": "Radio Marshal",
+    "genre": "Երաժշտական / Ժամանցային / Փոփ",
+    "stream_url": "http://164.132.169.60:8030/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/marshall.png"
+  },
+  {
+    "id": "radio-hay",
+    "name": "Radio Hay",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://de.auroramedia.am/radiohay",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiohay.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "russkoe-radio-yerevan",
+    "name": "Russkoe Radio Yerevan",
+    "genre": "Փոփ / Երաժշտական",
+    "stream_url": "https://de.auroramedia.am/rusradio",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radioalphayerevan.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "fm-1055",
+    "name": "FM 105.5",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://de.auroramedia.am/105.5",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/fm1055.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-sputnik-armenia",
+    "name": "Radio Sputnik Armenia",
+    "genre": "Լրատվական / Ժամանցային",
+    "stream_url": "https://icecast-rian.cdnvideo.ru/voicearm1",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/sputnik.png"
+  },
+  {
+    "id": "lratvakan-radio",
+    "name": "Lratvakan Radio",
+    "genre": "Լրատվական / Ժամանցային",
+    "stream_url": "http://212.34.233.78:8000/live",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/lratvakan.png"
+  },
+  {
+    "id": "hanrayin-radio",
+    "name": "Hanrayin Radio",
+    "genre": "Լրատվական / Տեղեկատվական",
+    "stream_url": "http://217.182.133.119:8052/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/hanrayin.png"
+  },
+  {
+    "id": "radio-jan-usa",
+    "name": "Radio Jan USA",
+    "genre": "Երաժշտական / Ժամանցային / Փոփ",
+    "stream_url": "http://s4.voscast.com:8864/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiojanusa.png"
+  },
+  {
+    "id": "pop-fm-usa",
+    "name": "Pop FM USA",
+    "genre": "Երաժշտական / Փոփ / Հիթեր",
+    "stream_url": "http://s4.voscast.com:8862/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/pop1075.png"
+  },
+  {
+    "id": "radio-comedy-usa",
+    "name": "RadioComedy USA",
+    "genre": "Հումորային / Երաժշտական / Ժամանցային",
+    "stream_url": "https://s6.voscast.com:11947/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/comedy.png"
+  },
+  {
+    "id": "arm-music-radio",
+    "name": "Arm Music Radio",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://listen7.myradio24.com/armmusic",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/armmusic.png"
+  },
+  {
+    "id": "radio-van-gyumri",
+    "name": "Radio Van Gyumri",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://a13.asurahosting.com/listen/radio_van_gyumri/radio.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/vangyumri.png"
+  },
+  {
+    "id": "radio-mshakuyt",
+    "name": "Radio Mshakuyt",
+    "genre": "Մշակութային / Տեղեկատվական",
+    "stream_url": "https://eu1.stream4cast.com/proxy/aamiry01/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/mshakuyt.png"
+  },
+  {
+    "id": "lav-radio",
+    "name": "Lav Radio",
+    "genre": "Փոփ / Հիթեր / Երաժշտական",
+    "stream_url": "http://164.132.169.60:8000/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/lavradio.png"
+  },
+  {
+    "id": "lav-radio-mix",
+    "name": "Lav Radio Mix",
+    "genre": "Երաժշտական / Հիթեր",
+    "stream_url": "http://164.132.169.60:8006/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/lavradiomix.png"
+  },
+  {
+    "id": "xfm-radio",
+    "name": "XFM Radio",
+    "genre": "Փոփ / Երաժշտական",
+    "stream_url": "http://164.132.169.60:8050/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/xfm.png"
+  },
+  {
+    "id": "mfm-music-radio",
+    "name": "MFM Music Radio",
+    "genre": "Հիթեր / Երաժշտական",
+    "stream_url": "http://164.132.169.60:8012/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/mfm.png"
+  },
+  {
+    "id": "radio-energy",
+    "name": "Radio Energy",
+    "genre": "Երաժշտական / Էլեկտրոնային",
+    "stream_url": "http://164.132.169.60:8044/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/energy.png"
+  },
+  {
+    "id": "radio-yeraz",
+    "name": "Radio Yeraz",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "http://streaming05.liveboxstream.uk:8008/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/yeraz.png"
+  },
+  {
+    "id": "classic-fm",
+    "name": "Classic FM",
+    "genre": "Դասական / Երաժշտական",
+    "stream_url": "https://de.auroramedia.am/classic",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/classicfm.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "jazz-fm",
+    "name": "Radio Jazz FM",
+    "genre": "Երաժշտական / Ջազ",
+    "stream_url": "https://de.auroramedia.am/jazz.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiojazz.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-monte-carlo",
+    "name": "Radio Monte Carlo - Retro and Gold",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://de.auroramedia.am/montecarlo",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/montecarlo.png", 
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-rocks",
+    "name": "Radio Rocks",
+    "genre": "Երաժշտական / Ռոք",
+    "stream_url": "https://de.auroramedia.am/roks",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiorocks.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "ser-fm-1",
+    "name": "SERFM 1 | Armenian Folk Radio",
+    "genre": "Երաժշտական / Ժամանցային / Հայկական",
+    "stream_url": "https://de.auroramedia.am/ser1",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/ser1.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "ser-fm-2",
+    "name": "SERFM 2 Armenian Pop Hit",
+    "genre": "Փոփ / Հիթեր / Երաժշտական / Հայկական",
+    "stream_url": "https://de.auroramedia.am/ser2",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/ser2.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "ser-fm-3",
+    "name": "SERFM 3 Armenian Dance",
+    "genre": "Երաժշտական / Ժամանցային / Հայկական",
+    "stream_url": "https://de.auroramedia.am/ser3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/ser3.png",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "referer": "https://auroramedia.am/"
+  },
+  {
+    "id": "radio-yan",
+    "name": "Radio YAN",
+    "genre": "Երաժշտական / Հայկական",
+    "stream_url": "https://237.185.153.160.host.secureserver.net/proxy/radioyan1/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radioyan.png"
+  },
+  {
+    "id": "radio-fama",
+    "name": "Radio Fama",
+    "genre": "Երաժշտական / Երիտասարդական",
+    "stream_url": "http://164.132.169.60:8036/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radiofama.jpg"
+  },
+  {
+    "id": "armenian-revolutionary-radio",
+    "name": "Armenian Revolutionary Radio",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "https://237.185.153.160.host.secureserver.net/proxy/radioyan2/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/revolutionary.png"
+  },
+  {
+    "id": "greek-radio",
+    "name": "Greek Zemibekiko Radio",
+    "genre": "Երաժշտական",
+    "stream_url": "https://237.185.153.160.host.secureserver.net/proxy/radioyan3/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/greek.png"
+  },
+  {
+    "id": "yerevan-nights",
+    "name": "Yerevan Nights",
+    "genre": "Հայկական / Ժամանցային / Երաժշտական",
+    "stream_url": "http://icecast.worldweb.services:81/YerevanNights",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/yerevannights.png"
+  },
+  {
+    "id": "radio-mariam",
+    "name": "Radio Mariam",
+    "genre": "Մշակութային / Կրթական",
+    "stream_url": "https://live.radiomariam.am/RadioMariam",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/azalia.png"
+  },
+  {
+    "id": "jour-news",
+    "name": "JourNews",
+    "genre": "Երաժշտական / Ժամանցային / Տեղեկատվական",
+    "stream_url": "https://radio.garden/api/ara/content/listen/7AyhmDTV/channel.mp3?hls=1&1797354218410",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/journews.png"
+  },
+  {
+    "id": "radio-avol",
+    "name": "Radio Avol",
+    "genre": "Երաժշտական",
+    "stream_url": "http://cast3.my-control-panel.com:7768/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/avol.png"
+  },
+  {
+    "id": "radio-surenavan",
+    "name": "Radio Surenavan",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://stream-175.surfernetwork.com/uww17gzn8x8uv",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/surenavan.png"
+  },
+  {
+    "id": "nor-radio",
+    "name": "Nor Radio USA",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://s4.voscast.com:9683/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/nor.png"
+  },
+  {
+    "id": "radio-ayk",
+    "name": "Radio AYK",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "http://82.145.63.122:4446/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/ayk.png"
+  },
+  {
+    "id": "radio-armenie",
+    "name": "Radio Arménie",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "http://direct.radioarmenie.com:9029/stream",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/radioarmenie.png"
+  },
+  {
+    "id": "armenian-power-radio",
+    "name": "Armenian Power Radio",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "https://stream-179.surfernetwork.com/fw6pqvkxe48uv",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/armenian-power.png"
+  },
+  {
+    "id": "radio-hayrenik",
+    "name": "Radio Hayrenik",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "https://streaming.radio.co/sb64369622/listen",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/hayreniq.png"
+  },
+  {
+    "id": "radio-ayp",
+    "name": "Radio AYP",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://stric6.streamakaci.com/radioayp.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/ayp.png"
+  },
+  {
+    "id": "voice-of-van",
+    "name": "Voice of Van",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "http://vovan.s3ming.com/vovan.mp3",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/vanvoice.png"
+  },
+  {
+    "id": "radio-arev",
+    "name": "Radio Arev",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://cast6.asurahosting.com/proxy/radioare/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/arev.png"
+  },
+  {
+    "id": "triktrak-radio",
+    "name": "Triktrak Armenian Radio",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "https://cast3.my-control-panel.com/proxy/triktrak/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/triktrak.png"
+  },
+  {
+    "id": "la-armenian-radio",
+    "name": "LA Armenian Radio",
+    "genre": "Հայկական / Ժամանցային / Երաժշտական",
+    "stream_url": "https://cast.thiff.com/proxy/laarmeni?mp=/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/laarmenian.png"
+  },
+  {
+    "id": "yeridasartoutian-tsayne",
+    "name": "Yeridasartoutian Tsayne",
+    "genre": "Երաժշտական / Երիտասարդական",
+    "stream_url": "http://65.108.98.93:8123/live",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/yeritdzayn.png"
+  },
+  {
+    "id": "meguerdichian-stream",
+    "name": "Meguerdichian Stream",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "http://65.108.98.93:8123/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/meguerdichian.png"
+  },
+  {
+    "id": "belgahay-radio",
+    "name": "BelgaHay Radio",
+    "genre": "Հայկական / Ժամանցային",
+    "stream_url": "https://streamer.radio.co/sa1357f891/listen",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/belgahay.png"
+  },
+  {
+    "id": "libano",
+    "name": "Libano Հայազգի Ձայն",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://c7.radioboss.fm:18299/autodj",
+    "logo_url": "https://raw.githubusercontent.com/grig3693-lgtm/radio-logos/main/hayazgidzayn.png"
+  },
+  {
+    "id": "101-armenia",
+    "name": "101.ru: Armenia",
+    "genre": "Երաժշտական / Ժամանցային",
+    "stream_url": "https://srv01.gpmradio.ru/stream/pro/aac/64/60",
+    "logo_url": "https://ca.radio.net/100/101ruarmenia.png"
+  }
+]
